@@ -36,3 +36,11 @@ Run the notebook from the repository root. It reads only the aggregate JSON file
 ROC AUC measures ranking performance. A value of 0.978 does not imply 97.8% classification accuracy or establish performance on previously unseen scaffolds. No scaffold-disjoint result is claimed here.
 
 The public summary cannot support a cross-validation distribution, an independent split audit or a feature importance plot. The original records, structures, model artifacts, individual scores and unpublished manuscript material remain private.
+
+## Separate validation example
+
+[Run the group split example](validation_example.py) with `python validation_example.py`. It creates 500 random numeric observations in 50 fictional groups. The demonstration keeps related observations together in five-fold cross-validation. Each split checks group overlap, fits preprocessing on the training partition and computes permutation importance on the held-out partition.
+
+For a scaffold-disjoint evaluation the grouping key would have to be a verified scaffold ID. The example uses invented groups to test that separation logic. The plot below and [fold scores](synthetic_folds.json) describe only the example. They provide no evidence for the study’s 0.978 result.
+
+![Feature importance on synthetic data only](synthetic_importance.png)

@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "folds": [
+    {
+      "fold": 1,
+      "test_size": 100,
+      "group_overlap": 0,
+      "roc_auc": 0.8131
+    },
+    {
+      "fold": 2,
+      "test_size": 100,
+      "group_overlap": 0,
+      "roc_auc": 0.9024
+    },
+    {
+      "fold": 3,
+      "test_size": 100,
+      "group_overlap": 0,
+      "roc_auc": 0.883
+    },
+    {
+      "fold": 4,
+      "test_size": 100,
+      "group_overlap": 0,
+      "roc_auc": 0.8599
+    },
+    {
+      "fold": 5,
+      "test_size": 100,
+      "group_overlap": 0,
+      "roc_auc": 0.7625
+    }
+  ]
+}
